@@ -374,28 +374,22 @@ def save_sql(data):
     lines.append("(")
 
     lines.append(
-        f"'{sql_escape(data['title'])}',"
-    )
+        f"'{sql_escape(data['title'])}',")
 
     lines.append(
-        f"'{sql_escape(data['slug'])}',"
-    )
+        f"'{sql_escape(data['slug'])}',")
 
     lines.append(
-        f"'{sql_escape(data['cover_image'])}',"
-    )
+        f"'{sql_escape(data['cover_image'])}',")
 
     lines.append(
-        f"'{sql_escape(data['category'])}',"
-    )
+        f"'{sql_escape(data['category'])}',")
 
     lines.append(
-        f"'{sql_escape(data['description'])}',"
-    )
+        f"'{sql_escape(data['description'])}',")
 
     lines.append(
-        f"'{sql_escape(data['status'])}',"
-    )
+        f"'{sql_escape(data['status'])}',")
 
     lines.append("0")
 
