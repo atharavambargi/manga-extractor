@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+extracted_data/
+extracted_sql/
+extraction_log.json
+current_status.json
+.env
